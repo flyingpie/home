@@ -59,8 +59,15 @@ M.toggle_outline = function()
 	end
 end
 
+-- Custom version of Snack's "qflist", which fixes quicklist opening files between the filebrowser and the quicklist.
 M.send_to_quicklist = function()
-	Snacks.picker.actions.qflist_all(Snacks.picker())
+	local picker = Snacks.picker()
+	if not picker then
+		return
+	end
+	local main = picker.main
+	Snacks.picker.actions.qflist_all(picker)
+	M.ensure_normal_win(main)
 end
 
 -- Sets the scroll size (how many lines to scroll using CTRL-U and CTRL-D).
@@ -81,6 +88,17 @@ M.toggle_images = function()
 		image.disable()
 	else
 		image.enable()
+	end
+end
+
+M.ensure_normal_win = function(win)
+	if win and vim.api.nvim_win_is_valid(win) then
+		local buf = vim.api.nvim_win_get_buf(win)
+		if vim.bo[buf].buftype == "nofile" then
+			local empty = vim.api.nvim_create_buf(false, false) -- unlisted
+			vim.bo[empty].bufhidden = "wipe"
+			vim.api.nvim_win_set_buf(win, empty)
+		end
 	end
 end
 

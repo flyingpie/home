@@ -107,6 +107,11 @@ return {
 
 						picker:refresh()
 					end,
+					qflist_main = function(picker)
+						local main = picker.main
+						Snacks.picker.actions.qflist(picker)
+						require("config._funcs").ensure_normal_win(main)
+					end,
 				},
 				formatters = {
 					file = {
@@ -144,7 +149,7 @@ return {
 				win = {
 					input = {
 						keys = {
-							["<C-l>"] = { "qflist", mode = { "n", "i" } }, -- Copy all results to quickfix
+							["<C-l>"] = { "qflist_main", mode = { "n", "i" } }, -- Copy all results to quickfix
 							["<C-h>"] = { "toggle_hidden_ignored", mode = { "n", "i" } },
 						},
 					},
