@@ -131,7 +131,6 @@
 					"Argument": "--app=https://teams.cloud.microsoft/"
 				}
 			],
-			"ProcessName": "msedge",
 			"AttachMode": "FindOrStart",
 			"WindowTitle": ".*\\| Microsoft Teams$",
 			"HideOnFocusLost": "Never",
