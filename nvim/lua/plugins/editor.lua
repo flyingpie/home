@@ -135,7 +135,7 @@ return {
 			keymaps = {
 				view = {
 					quit = "q", -- Close diff tab
-					-- toggle_explorer = "<leader>b", -- Toggle explorer visibility (explorer mode only)
+					toggle_explorer = "<leader>e", -- Toggle explorer visibility (explorer mode only)
 					-- focus_explorer = "<leader>e", -- Focus explorer panel (explorer mode only)
 					next_hunk = "]c", -- Jump to next change
 					prev_hunk = "[c", -- Jump to previous change
