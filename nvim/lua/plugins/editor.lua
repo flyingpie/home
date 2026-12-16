@@ -1,5 +1,8 @@
 return {
 
+	{ "folke/flash.nvim", version = false },
+	{ "folke/ts-comments.nvim", version = false },
+
 	-- blink.cmp
 	{
 		"saghen/blink.cmp",
