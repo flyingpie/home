@@ -59,7 +59,7 @@ alias python="python3"
 alias ts="tailscale"
 alias vim="nvim"
 alias vimx="NVIM_APPNAME=nvim-v3 nvim"
-alias vm="cd ~/vm"
+alias vm="cd ~/syncthing/settings/vm"
 alias x="xdg-open"
 alias z="zellij attach -c"
 
