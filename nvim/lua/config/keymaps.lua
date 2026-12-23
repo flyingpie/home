@@ -77,6 +77,7 @@ kset("n",	"<C-Space>",			vim.lsp.buf.hover,									{ desc = "Show LSP info" })
 kset("n",	"<leader>o",			funcs.toggle_outline,								{ desc = "Toggle Between Minimap And Outline" })
 kset("i",	"<C-l>",				funcs.send_to_quicklist,							{ desc = "Send FZF Items To Quicklist" })
 kset("n",	"<leader>ui",			funcs.toggle_images,								{ desc = "Toggle images" })
+kset("n",	"<leader>ud",			funcs.toggle_diag_severity,							{ desc = "Cycle Diagnostics Virtual Text Level" })
 
 --------------------------------
 -- NSql

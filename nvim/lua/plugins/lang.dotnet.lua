@@ -42,6 +42,7 @@ return {
 			vim.keymap.set("n", "<leader>dO",	dap.step_over,			{ desc = "Step over (alt)"				})
 			vim.keymap.set("n", "<leader>dC",	dap.run_to_cursor,		{ desc = "Run to cursor"				})
 			vim.keymap.set("n", "<leader>dr",	dap.repl.toggle,		{ desc = "Toggle DAP REPL"				})
+			vim.keymap.set("n", "<leader>du",	"<cmd>DapViewToggle<CR>",	{ desc = "Toggle DAP view"				})
 			vim.keymap.set("n", "<leader>dj",	dap.down,				{ desc = "Go down stack frame"			})
 			vim.keymap.set("n", "<leader>dk",	dap.up,					{ desc = "Go up stack frame"			})
 			-- stylua: ignore end

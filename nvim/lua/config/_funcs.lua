@@ -102,4 +102,22 @@ M.ensure_normal_win = function(win)
 	end
 end
 
+-- Toggle diagnostics between everything and errors-only.
+M.toggle_diag_severity = function()
+	local vt = vim.diagnostic.config().virtual_text
+
+	local lvl = vt.severity.min
+	if lvl == vim.diagnostic.severity.ERROR then
+		lvl = vim.diagnostic.severity.HINT
+		vim.notify("Diag level HINT")
+	else
+		lvl = vim.diagnostic.severity.ERROR
+		vim.notify("Diag level ERROR")
+	end
+
+	vim.diagnostic.config({
+		virtual_text = vim.tbl_extend("force", vt, { severity = { min = lvl } }),
+	})
+end
+
 return M
