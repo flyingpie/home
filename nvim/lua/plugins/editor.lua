@@ -345,6 +345,15 @@ return {
 		},
 	},
 
+	-- oil
+	{
+		"stevearc/oil.nvim",
+		---@module 'oil'
+		---@type oil.SetupOpts
+		opts = {},
+		lazy = false,
+	},
+
 	-- outline
 	{
 		"hedyhli/outline.nvim",
