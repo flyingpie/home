@@ -1,0 +1,25 @@
+<application>
+  <component name="RecentProjectsManager">
+    <option name="additionalInfo">
+      <map>
+        <entry key="$USER_HOME$/DataGripProjects/default">
+          <value>
+            <RecentProjectMetaInfo frameTitle="default – console [dev_dtr]" opened="true" projectWorkspaceId="3KHKpI3i5osYo1RDFrFRxiLuvUd">
+              <option name="activationTimestamp" value="1798127937051" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="DB-263.9005.88" />
+              <option name="buildTimestamp" value="1797432240000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="1" />
+              </option>
+              <frame x="0" y="0" width="3072" height="1696" extendedState="6" />
+              <option name="productionCode" value="DB" />
+              <option name="projectOpenTimestamp" value="1798102766125" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="lastOpenedProject" value="$USER_HOME$/DataGripProjects/default" />
+  </component>
+</application>

@@ -1,0 +1,248 @@
+<project version="4">
+  <component name="BookmarksManager">
+    <option name="groups">
+      <GroupState>
+        <option name="name" value="default" />
+      </GroupState>
+    </option>
+  </component>
+  <component name="DatabaseSearchPathStorage">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/f8c004a2-da57-4a28-aec0-9a4a1dde4fa0/console.sql" value="schema/dtr.public" />
+  </component>
+  <component name="DatabaseView">
+    <expand>
+      <path>
+        <item name="Root Folder" type="21c23a99:DvForestRootFolder" />
+        <item name="1:0:dtrv1" type="ca3bdceb:DvNiceFolder" />
+      </path>
+      <path>
+        <item name="Root Folder" type="21c23a99:DvForestRootFolder" />
+        <item name="17:0:dtrv2" type="ca3bdceb:DvNiceFolder" />
+      </path>
+      <path>
+        <item name="Root Folder" type="21c23a99:DvForestRootFolder" />
+        <item name="17:0:dtrv2" type="ca3bdceb:DvNiceFolder" />
+        <item name="18:17:dev" type="ca3bdceb:DvNiceFolder" />
+      </path>
+      <path>
+        <item name="Root Folder" type="21c23a99:DvForestRootFolder" />
+        <item name="17:0:dtrv2" type="ca3bdceb:DvNiceFolder" />
+        <item name="18:17:dev" type="ca3bdceb:DvNiceFolder" />
+        <item name="dev_dtr: DSN" type="27e358d6:DataSourceNode" />
+      </path>
+      <path>
+        <item name="Root Folder" type="21c23a99:DvForestRootFolder" />
+        <item name="17:0:dtrv2" type="ca3bdceb:DvNiceFolder" />
+        <item name="18:17:dev" type="ca3bdceb:DvNiceFolder" />
+        <item name="dev_dtr: DSN" type="27e358d6:DataSourceNode" />
+        <item name="dtr: database" type="162271b6:PgImplModel$Database" />
+      </path>
+      <path>
+        <item name="Root Folder" type="21c23a99:DvForestRootFolder" />
+        <item name="17:0:dtrv2" type="ca3bdceb:DvNiceFolder" />
+        <item name="18:17:dev" type="ca3bdceb:DvNiceFolder" />
+        <item name="dev_dtr: DSN" type="27e358d6:DataSourceNode" />
+        <item name="dtr: database" type="162271b6:PgImplModel$Database" />
+        <item name="public: schema" type="983ebcf7:PgImplModel$Schema" />
+      </path>
+      <path>
+        <item name="Root Folder" type="21c23a99:DvForestRootFolder" />
+        <item name="17:0:dtrv2" type="ca3bdceb:DvNiceFolder" />
+        <item name="18:17:dev" type="ca3bdceb:DvNiceFolder" />
+        <item name="dev_dtr: DSN" type="27e358d6:DataSourceNode" />
+        <item name="dtr: database" type="162271b6:PgImplModel$Database" />
+        <item name="public: schema" type="983ebcf7:PgImplModel$Schema" />
+        <item name="Family of 7 table (host: schema public)" type="28178dcc:BaseModel$BaseNamingIdentifyingFamily" />
+      </path>
+      <path>
+        <item name="Root Folder" type="21c23a99:DvForestRootFolder" />
+        <item name="17:0:dtrv2" type="ca3bdceb:DvNiceFolder" />
+        <item name="18:17:dev" type="ca3bdceb:DvNiceFolder" />
+        <item name="dev_dtr: DSN" type="27e358d6:DataSourceNode" />
+        <item name="dtr: database" type="162271b6:PgImplModel$Database" />
+        <item name="public: schema" type="983ebcf7:PgImplModel$Schema" />
+        <item name="Family of 1 view (host: schema public)" type="28178dcc:BaseModel$BaseNamingIdentifyingFamily" />
+      </path>
+      <path>
+        <item name="Root Folder" type="21c23a99:DvForestRootFolder" />
+        <item name="17:0:dtrv2" type="ca3bdceb:DvNiceFolder" />
+        <item name="21:17:tst" type="ca3bdceb:DvNiceFolder" />
+      </path>
+      <path>
+        <item name="Root Folder" type="21c23a99:DvForestRootFolder" />
+        <item name="17:0:dtrv2" type="ca3bdceb:DvNiceFolder" />
+        <item name="22:17:ci" type="ca3bdceb:DvNiceFolder" />
+      </path>
+      <path>
+        <item name="Root Folder" type="21c23a99:DvForestRootFolder" />
+        <item name="25:0:local" type="ca3bdceb:DvNiceFolder" />
+      </path>
+    </expand>
+    <select />
+  </component>
+  <component name="FileEditorManager">
+    <leaf ideFingerprint="1hkcks967y2m" SIDE_TABS_SIZE_LIMIT_KEY="-1">
+      <file current-in-tab="true">
+        <entry file="file://$APPLICATION_CONFIG_DIR$/consoles/db/f8c004a2-da57-4a28-aec0-9a4a1dde4fa0/console.sql" file-id="641566" managing-fs="1794150089683">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="308">
+              <caret line="14" selection-start-line="14" selection-end-line="14" />
+            </state>
+          </provider>
+        </entry>
+        <tab><![CDATA[{"tabTitle":"console [dev_dtr]","foregroundColor":-8414541,"textAttributes":{"name":"a"},"icon":[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,48,10,24,112,114,111,118,105,100,101,114,115,47,112,111,115,116,103,114,101,115,113,108,46,115,118,103,26,12,99,111,109,46,105,110,116,101,108,108,105,106,40,-44,-127,-114,-32,7,48,2]}]]></tab>
+      </file>
+    </leaf>
+  </component>
+  <component name="FileTypeUsageLocalSummary"><![CDATA[{
+  "data": {
+    "SQL": {
+      "usageCount": 3,
+      "lastUsed": 1798126807539
+    }
+  }
+}]]></component>
+  <component name="IdeDocumentHistory">{
+  &quot;changedPaths&quot;: [
+    &quot;/home/marco/.home/datagrip/config/consoles/db/f8c004a2-da57-4a28-aec0-9a4a1dde4fa0/console.sql&quot;
+  ]
+}</component>
+  <component name="IgnoredFileRootStore">
+    <option name="generatedRoots">
+      <set>
+        <option value="$PROJECT_DIR$/.idea" />
+      </set>
+    </option>
+  </component>
+  <component name="LanguageUsageStatistics">
+    <language id="SQL">
+      <summary usageCount="3" lastUsage="1798126807541" />
+    </language>
+  </component>
+  <component name="ProjectRoots">
+    <project-root url="file://$PROJECT_DIR$" />
+    <project-root url="file://$USER_HOME$/syncthing/work/sql" />
+    <project-root url="file://$USER_HOME$/workspace/isres/dtrv2_1" />
+  </component>
+  <component name="ProjectView">
+    <navigator currentView="ProjectPane" proportions="" version="1" />
+    <panes>
+      <pane id="ProjectPane">
+        <subPane>
+          <expand>
+            <path>
+              <item name="default" type="e2ad676d:AttachableProjectViewPane$1$1" />
+              <item name="dir{file:///home/marco/DataGripProjects/default}" type="377199ff:AttachableProjectViewPane$1$1$1" />
+            </path>
+          </expand>
+          <select />
+          <presentation isExpanded="true">
+            <attributes />
+            <data iconPath="expui/toolwindows/project.svg" iconPlugin="com.intellij" isLeaf="false" text="default" />
+            <item name="default" type="e2ad676d:AttachableProjectViewPane$1$1" />
+            <presentation isExpanded="true">
+              <attributes>
+                <map>
+                  <entry key="filePath" value="$PROJECT_DIR$" />
+                </map>
+              </attributes>
+              <data iconPath="expui/nodes/folder.svg" iconPlugin="com.intellij" isLeaf="false" text="default" />
+              <item name="dir{file:///home/marco/DataGripProjects/default}" type="377199ff:AttachableProjectViewPane$1$1$1" />
+            </presentation>
+            <presentation isExpanded="false">
+              <attributes>
+                <map>
+                  <entry key="filePath" value="$USER_HOME$/workspace/isres/dtrv2_1" />
+                </map>
+              </attributes>
+              <data iconPath="expui/nodes/folder.svg" iconPlugin="com.intellij" isLeaf="false" text="dtrv2_1" />
+              <item name="dir{file:///home/marco/workspace/isres/dtrv2_1}" type="377199ff:AttachableProjectViewPane$1$1$1" />
+            </presentation>
+            <presentation isExpanded="false">
+              <attributes>
+                <map>
+                  <entry key="filePath" value="$USER_HOME$/syncthing/work/sql" />
+                </map>
+              </attributes>
+              <data iconPath="expui/nodes/folder.svg" iconPlugin="com.intellij" isLeaf="false" text="sql" />
+              <item name="dir{file:///home/marco/syncthing/work/sql}" type="377199ff:AttachableProjectViewPane$1$1$1" />
+            </presentation>
+            <presentation isExpanded="false">
+              <attributes />
+              <data iconPath="expui/fileTypes/scratches.svg" iconPlugin="com.intellij" isLeaf="false" text="Scratches and Consoles" />
+              <item name="Scratches and Consoles" type="b85a3e1f:ScratchTreeStructureProvider$MyProjectNode" />
+            </presentation>
+          </presentation>
+        </subPane>
+      </pane>
+      <pane id="Scope" />
+      <pane id="Scope" />
+    </panes>
+  </component>
+  <component name="ToolWindowManager">
+    <layoutV2>
+      <window_info active="true" content_ui="combo" id="Database" order="0" visible="true" weight="0.15055338" />
+      <window_info anchor="bottom" id="Version Control" order="0" />
+      <window_info anchor="bottom" id="Find" order="1" />
+      <window_info anchor="bottom" id="Run" order="2" />
+      <window_info anchor="bottom" id="Debug" order="3" weight="0.4" />
+      <window_info anchor="bottom" id="Inspection" order="4" weight="0.4" />
+      <window_info anchor="bottom" id="Database.Output" order="5" visible="true" weight="0.3298939" />
+      <window_info anchor="right" id="air.threads" order="0" weight="0.25" />
+      <window_info anchor="right" content_ui="combo" id="Project" order="1" visible="true" weight="0.11409505" />
+      <window_info anchor="right" id="Structure" order="2" side_tool="true" weight="0.25" />
+      <unified_weights bottom="0.3298939" left="0.15055338" right="0.11409505" />
+    </layoutV2>
+    <recentWindows>
+      <value>Database.Output</value>
+      <value>Database</value>
+    </recentWindows>
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="1920" y="0" key="#Plugins" timestamp="1798103413948">
+      <screen x="1920" y="0" width="3072" height="1728" />
+    </state>
+    <state x="1920" y="0" key="#Plugins/0.0.1920.1080/1920.0.3072.1728@1920.0.3072.1728" timestamp="1798103413948" />
+    <state x="1920" y="0" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1798103199401">
+      <screen x="1920" y="0" width="3072" height="1728" />
+    </state>
+    <state x="1920" y="0" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1920.1080/1920.0.3072.1728@1920.0.3072.1728" timestamp="1798103199401" />
+    <state width="3072" height="527" key="GridCell.Tab.0.bottom" timestamp="1798126990184">
+      <screen x="0" y="0" width="3072" height="1728" />
+    </state>
+    <state width="3072" height="527" key="GridCell.Tab.0.bottom/0.0.1920.1080/1920.0.3072.1728@1920.0.3072.1728" timestamp="1798103440718" />
+    <state width="3072" height="527" key="GridCell.Tab.0.bottom/0.0.3072.1728@0.0.3072.1728" timestamp="1798126990184" />
+    <state width="3072" height="527" key="GridCell.Tab.0.center" timestamp="1798126990184">
+      <screen x="0" y="0" width="3072" height="1728" />
+    </state>
+    <state width="3072" height="527" key="GridCell.Tab.0.center/0.0.1920.1080/1920.0.3072.1728@1920.0.3072.1728" timestamp="1798103440718" />
+    <state width="3072" height="527" key="GridCell.Tab.0.center/0.0.3072.1728@0.0.3072.1728" timestamp="1798126990184" />
+    <state width="3072" height="527" key="GridCell.Tab.0.left" timestamp="1798126990183">
+      <screen x="0" y="0" width="3072" height="1728" />
+    </state>
+    <state width="3072" height="527" key="GridCell.Tab.0.left/0.0.1920.1080/1920.0.3072.1728@1920.0.3072.1728" timestamp="1798103440717" />
+    <state width="3072" height="527" key="GridCell.Tab.0.left/0.0.3072.1728@0.0.3072.1728" timestamp="1798126990183" />
+    <state width="3072" height="527" key="GridCell.Tab.0.right" timestamp="1798126990184">
+      <screen x="0" y="0" width="3072" height="1728" />
+    </state>
+    <state width="3072" height="527" key="GridCell.Tab.0.right/0.0.1920.1080/1920.0.3072.1728@1920.0.3072.1728" timestamp="1798103440718" />
+    <state width="3072" height="527" key="GridCell.Tab.0.right/0.0.3072.1728@0.0.3072.1728" timestamp="1798126990184" />
+    <state x="1920" y="0" width="1194" height="902" key="SettingsEditor" timestamp="1798103489959">
+      <screen x="1920" y="0" width="3072" height="1728" />
+    </state>
+    <state x="1920" y="0" width="1194" height="902" key="SettingsEditor/0.0.1920.1080/1920.0.3072.1728@1920.0.3072.1728" timestamp="1798103489959" />
+    <state x="1920" y="0" key="UnifiedPluginsPage.StandaloneDialog" timestamp="1798103263920">
+      <screen x="1920" y="0" width="3072" height="1728" />
+    </state>
+    <state x="1920" y="0" key="UnifiedPluginsPage.StandaloneDialog/0.0.1920.1080/1920.0.3072.1728@1920.0.3072.1728" timestamp="1798103263920" />
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$APPLICATION_CONFIG_DIR$/consoles/db/f8c004a2-da57-4a28-aec0-9a4a1dde4fa0/console.sql">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="308">
+          <caret line="14" selection-start-line="14" selection-end-line="14" />
+        </state>
+      </provider>
+    </entry>
+  </component>
+</project>

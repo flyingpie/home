@@ -1,0 +1,21 @@
+<application>
+  <component name="DimensionService">
+    <size key="GridCell.Tab.0.left.3840.0.6144.3456@192dpi" width="6144" height="1054" />
+    <size key="GridCell.Tab.0.center.3840.0.6144.3456@192dpi" width="6144" height="1054" />
+    <size key="GridCell.Tab.0.right.3840.0.6144.3456@192dpi" width="6144" height="1054" />
+    <size key="GridCell.Tab.0.bottom.3840.0.6144.3456@192dpi" width="6144" height="1054" />
+    <size key="GridCell.Tab.0.left.0.0.6144.3456@192dpi" width="6144" height="1054" />
+    <size key="GridCell.Tab.0.center.0.0.6144.3456@192dpi" width="6144" height="1054" />
+    <size key="GridCell.Tab.0.right.0.0.6144.3456@192dpi" width="6144" height="1054" />
+    <size key="GridCell.Tab.0.bottom.0.0.6144.3456@192dpi" width="6144" height="1054" />
+  </component>
+  <component name="SingleStripeButtonsState">
+    <id>Database</id>
+    <id>Project</id>
+    <id>Database.Output</id>
+    <id>air.threads</id>
+  </component>
+  <component name="WindowManager">
+    <frame x="0" y="0" width="3072" height="1696" extendedState="6" />
+  </component>
+</application>
