@@ -45,3 +45,6 @@ keybinding:
       - "4"
       - "5"
     focusMainView: "l"
+
+update:
+  method: never
