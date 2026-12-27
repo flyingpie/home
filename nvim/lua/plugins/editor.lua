@@ -350,7 +350,9 @@ return {
 		"stevearc/oil.nvim",
 		---@module 'oil'
 		---@type oil.SetupOpts
-		opts = {},
+		opts = {
+			default_file_explorer = false, -- We're using oil in floating mode only and have Snacks explorer as default.
+		},
 		lazy = false,
 	},
 
