@@ -1,3 +1,4 @@
+com.intellij.air
 com.intellij.ja
 com.intellij.ko
 com.intellij.mcpServer

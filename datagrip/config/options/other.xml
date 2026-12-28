@@ -1,0 +1,73 @@
+<application>
+  <component name="AgentPromptHistoryState">{}</component>
+  <component name="AgentSessionFolderState">{}</component>
+  <component name="AgentSessionLaunchPreferencesState">{}</component>
+  <component name="AgentSessionPickState">{}</component>
+  <component name="AgentThreadUserColorOverrides">{}</component>
+  <component name="AgentWorkbenchTerminalSessions">{}</component>
+  <component name="AirJcpWorkspaceSelection">{}</component>
+  <component name="AirMobileControl">{}</component>
+  <component name="AirOnboardingLifecycle">{
+  &quot;phase&quot;: &quot;ELIGIBLE&quot;,
+  &quot;eligibilityReported&quot;: true
+}</component>
+  <component name="FileEditorProviderManager">{}</component>
+  <component name="LangManager">
+    <option name="languageName" value="SQL" />
+  </component>
+  <component name="NotRoamableUiSettings">
+    <option name="fontSize" value="13.0" />
+    <option name="presentationModeIdeScale" value="1.75" />
+    <option name="experimentalSingleStripe" value="true" />
+  </component>
+  <component name="PropertyService"><![CDATA[{
+  "keyToString": {
+    "DG.SingleStripe.AddAgentSessions": "true",
+    "DG.SingleStripe.AddDatabaseOutput": "true",
+    "DG.SingleStripe.Customization2": "true",
+    "DG.SingleStripe.RemoveLegacyDelta": "true",
+    "LAST_EXTRACTOR_SCRIPTS_CLEANUP_VERSION/data/aggregators": "DB-263.9005.88",
+    "LAST_EXTRACTOR_SCRIPTS_CLEANUP_VERSION/data/extractors": "DB-263.9005.88",
+    "RunOnceActivity.TerminalFontSettingsService.fixStoredNonMonospacedFonts": "true",
+    "RunOnceActivity.TerminalOptionsProvider.ClassicTerminalEngineMigration.2026.3": "true",
+    "RunOnceActivity.TerminalOptionsProvider.TerminalEngineMigration.2026.1": "true",
+    "RunOnceActivity.TerminalOptionsProvider.appTitleMigration.2026.1.1": "true",
+    "RunOnceActivity.VFSInitializationConditionsToFusReporter": "true",
+    "RunOnceActivity.git.modal.commit.toggle": "true",
+    "RunOnceActivity.plugin.auto.update.checked.for.plugin.update.source": "true",
+    "RunOnceActivity.reset.auto.reparse.settings.to.default": "true",
+    "SettingsSearchHistory": "Query Execution",
+    "UnifiedPluginsSearchHistory": "/invalid\nnight",
+    "air.dedicated.frame.state.cleaned": "true",
+    "air.shortcut.takeover.legacy.preferences.migrated": "true",
+    "database.notebook.setting.id": "f7d80568-bd94-4e87-84d5-b0a2435fedc8",
+    "ea.auto.report.notified": "2",
+    "evlsprt3.263": "5",
+    "fileTypeChangedCounter": "1",
+    "fontSizeToResetConsole": "13.0",
+    "fontSizeToResetEditor": "13.0",
+    "git.working.trees.number.of.projects.with.git": "4",
+    "got.it.tooltip.database.cloud.explorer.promo": "1",
+    "got.it.tooltip.database.output.got.it.tooltip": "1",
+    "got.it.tooltip.database.schema.control.got.it": "1",
+    "migrated.non.roamable.values.from.general.settings": "true",
+    "plugin.auto.update.notify.once.after.plugin.installation": "true",
+    "plugin.auto.update.show.banner.once": "true",
+    "previousColorScheme": "_@user_Nightfall",
+    "registry.to.advanced.settings.migration.build": "DB-263.9005.88",
+    "tab_selection_count": "4"
+  },
+  "keyToStringList": {
+    "fileTypeDetectors": [
+      "com.intellij.ide.scratch.ScratchFileServiceImpl$Detector",
+      "com.intellij.database.vfs.DbStorageFileType$Detector",
+      "org.jetbrains.plugins.textmate.TextMateFileType$TextMateFileDetector"
+    ]
+  }
+}]]></component>
+  <component name="ReworkedTerminalUsage">{
+  &quot;firstIdeSessionMoment&quot;: {
+    &quot;type&quot;: &quot;org.jetbrains.plugins.terminal.TerminalFirstIdeSessionMoment.BeforeTrackingStarted&quot;
+  }
+}</component>
+</application>

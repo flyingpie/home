@@ -1,0 +1,59 @@
+Git4Idea|Version Controls
+XPathView|HTML and XML
+com.intellij.air|AI-Powered
+com.intellij.bigdatatools.core|null
+com.intellij.bookmarks|null
+com.intellij.completion.ml.ranking|Local AI/ML Tools
+com.intellij.configurationScript|IDE Settings
+com.intellij.database.ide|null
+com.intellij.database|Database
+com.intellij.datagrip.customization|null
+com.intellij.dev|Other Tools
+com.intellij.diagram|Other Tools
+com.intellij.grid|Other Tools
+com.intellij.groovy.scripting|Languages
+com.intellij.ide.policies|null
+com.intellij.marketplace.ml|Local AI/ML Tools
+com.intellij.mermaid|Languages
+com.intellij.modules.asyncProfiler|Libraries
+com.intellij.modules.compose|Libraries
+com.intellij.modules.jcef|Libraries
+com.intellij.modules.jna|Libraries
+com.intellij.modules.json|Languages
+com.intellij.modules.pty4j|Libraries
+com.intellij.navbar|null
+com.intellij.platform.charts|Libraries
+com.intellij.platform.daemon|IDE Settings
+com.intellij.platform.images|null
+com.intellij.platform.serviceView|null
+com.intellij.platform.ssh|null
+com.intellij.platform.tasks|null
+com.intellij.platform.testRunner|null
+com.intellij.platform.vcs|null
+com.intellij.plugins.datagrip.solarized.colorscheme|UI
+com.intellij.problemsView|null
+com.intellij.recentFiles|null
+com.intellij.searcheverywhere.ml|Local AI/ML Tools
+com.intellij.srmi.ijs|null
+com.intellij.structuralSearch|null
+com.intellij.structureView|null
+com.intellij.todo|null
+com.intellij.xml|Languages
+com.intellij|null
+com.jetbrains.performancePlugin|Other Tools
+com.jetbrains.remoteDevServer|Remote Development
+com.jetbrains.remoteDevelopment|Remote Development
+com.jetbrains.station|Remote Development
+intellij.database.artifactsBundle|null
+intellij.database.cloudExplorer.aws|null
+intellij.database.cloudExplorer.gcloud|null
+intellij.git.commit.modal|Version Controls
+intellij.grid.loader.json|null
+intellij.grid.loader.xls|null
+intellij.java.aetherDependencyResolver.plugin|Build Tools
+org.intellij.plugins.markdown|Languages
+org.jetbrains.plugins.terminal|Other Tools
+org.jetbrains.plugins.textmate|Languages
+org.jetbrains.plugins.yaml|Languages
+tanvd.grazi|Languages
+training|null

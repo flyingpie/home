@@ -1,0 +1,52 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <e n="$SelectAll">
+      <i c="2" l="1798103195742" />
+    </e>
+    <e n="CollapseSelection">
+      <i c="1" l="1798103469277" />
+    </e>
+    <e n="Console.Jdbc.Execute">
+      <i c="11" l="1798127028597" />
+    </e>
+    <e n="DatabaseView.CopyAction">
+      <i c="1" l="1798103189568" />
+    </e>
+    <e n="DatabaseView.CreateNewFolder">
+      <i c="1" l="1798103176557" />
+    </e>
+    <e n="EditorBackSpace">
+      <i c="25" l="1798127026627" />
+    </e>
+    <e n="EditorChooseLookupItemReplace">
+      <i c="4" l="1798127012992" />
+    </e>
+    <e n="EditorEnter">
+      <i c="16" l="1798127024794" />
+    </e>
+    <e n="EditorTab">
+      <i c="22" l="1798127027191" />
+    </e>
+    <e n="SettingsEntryPoint">
+      <i c="3" l="1798103268424" />
+    </e>
+    <e n="ShowPlugins">
+      <i c="1" l="1798103232469" />
+    </e>
+    <e n="ShowSettings">
+      <i c="2" l="1798103270214" />
+    </e>
+    <e n="com.intellij.database.config.editor.actions.DataSourceQuickFixAction$MyFixAction">
+      <i c="1" l="1798103159846" />
+    </e>
+    <e n="com.intellij.notification.NotificationAction$Simple">
+      <i c="1" l="1798103410374" />
+    </e>
+    <e n="com.intellij.openapi.actionSystem.AnActionWrapper">
+      <i c="77" l="1798127028058" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.customFrameDecorations.header.toolbar.MainMenuButton$ShowMenuAction">
+      <i c="1" l="1798103228194" />
+    </e>
+  </component>
+</application>

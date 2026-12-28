@@ -1,0 +1,5 @@
+<application>
+  <component name="PathMacrosImpl">
+    <macro name="DB_ARTIFACTS_BUNDLE" value="/app/plugins/database-artifactsBundle/artifacts" />
+  </component>
+</application>

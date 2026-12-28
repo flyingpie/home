@@ -1,0 +1,53 @@
+<application>
+  <component name="ModeWidgetSettings" migrated="true" />
+  <component name="VimJumpsSettings">
+    <project id="jf1ate0728el7br60vsa">
+      <jump line="3" column="0" filename="$APPLICATION_CONFIG_DIR$/consoles/db/f8c004a2-da57-4a28-aec0-9a4a1dde4fa0/console.sql" protocol="file" />
+      <jump line="0" column="0" filename="$APPLICATION_CONFIG_DIR$/consoles/db/f8c004a2-da57-4a28-aec0-9a4a1dde4fa0/console.sql" protocol="file" />
+      <jump line="6" column="28" filename="$APPLICATION_CONFIG_DIR$/consoles/db/f8c004a2-da57-4a28-aec0-9a4a1dde4fa0/console.sql" protocol="file" />
+    </project>
+    <project id="vla3ijtpfs8hcagkrtub">
+      <jump line="0" column="0" filename="$APPLICATION_CONFIG_DIR$/consoles/db/f8c004a2-da57-4a28-aec0-9a4a1dde4fa0/console.sql" protocol="file" />
+      <jump line="7" column="0" filename="$APPLICATION_CONFIG_DIR$/consoles/db/f8c004a2-da57-4a28-aec0-9a4a1dde4fa0/console.sql" protocol="file" />
+      <jump line="10" column="12" filename="$APPLICATION_CONFIG_DIR$/consoles/db/f8c004a2-da57-4a28-aec0-9a4a1dde4fa0/console.sql" protocol="file" />
+    </project>
+  </component>
+  <component name="VimMarksSettings">
+    <globalmarks />
+    <localmarks>
+      <file name="$APPLICATION_CONFIG_DIR$/consoles/db/f8c004a2-da57-4a28-aec0-9a4a1dde4fa0/console.sql" timestamp="1798127051643">
+        <mark key="'" line="10" column="12" />
+        <mark key="[" line="10" column="13" />
+        <mark key="]" line="10" column="13" />
+        <mark key="^" line="10" column="13" />
+        <mark key="." line="10" column="12" />
+      </file>
+    </localmarks>
+  </component>
+  <component name="VimRegisterSettings">
+    <registers>
+      <register name="&quot;" type="CHARACTER_WISE">
+        <text encoding="base64">cHVibGljLmFzc2V0cyBhIG9uIHJvdXRlcy5hc3NldF9pZCA9IGEuaWQ=</text>
+      </register>
+      <register name="*" type="CHARACTER_WISE">
+        <text encoding="base64">cHVibGljLmFzc2V0cyBhIG9uIHJvdXRlcy5hc3NldF9pZCA9IGEuaWQ=</text>
+      </register>
+      <register name="-" type="CHARACTER_WISE">
+        <text encoding="base64">cHVibGljLmFzc2V0cyBhIG9uIHJvdXRlcy5hc3NldF9pZCA9IGEuaWQ=</text>
+      </register>
+      <register name="." type="CHARACTER_WISE">
+        <text encoding="base64" />
+      </register>
+    </registers>
+  </component>
+  <component name="VimSearchSettings">
+    <search>
+      <last-offset encoding="base64" />
+      <last-dir encoding="base64">MQ==</last-dir>
+      <show-last encoding="base64">ZmFsc2U=</show-last>
+    </search>
+  </component>
+  <component name="VimVariables">
+    <vim-variables />
+  </component>
+</application>

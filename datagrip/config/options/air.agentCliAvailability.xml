@@ -1,0 +1,10 @@
+<application>
+  <component name="AirAgentCliAvailability"><![CDATA[{
+  "agents": {
+    "opencode": {},
+    "pi": {},
+    "codex": {},
+    "claude": {}
+  }
+}]]></component>
+</application>

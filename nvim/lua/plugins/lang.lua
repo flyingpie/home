@@ -34,6 +34,13 @@ return {
 	{
 		"neovim/nvim-lspconfig",
 		version = "*",
+		opts = {
+			diagnostics = {
+				virtual_text = {
+					severity = { min = vim.diagnostic.severity.WARN }, -- Warnings and higher
+				},
+			},
+		},
 		init = function()
 			----------------------------------------------------------
 			-- Align CodeLens text to line indentation.
