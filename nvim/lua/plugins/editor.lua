@@ -351,7 +351,6 @@ return {
 		---@module 'oil'
 		---@type oil.SetupOpts
 		opts = {},
-		lazy = false,
 	},
 
 	-- outline

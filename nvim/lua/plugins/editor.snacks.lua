@@ -96,15 +96,26 @@ return {
 						local h = picker.opts.hidden
 						local i = picker.opts.ignored
 
-						if not h and not i then
+						-- Store "exclude" as configured under Snacks, so we can restore them later.
+						if not picker.opts._exclude then
+							picker.opts._exclude = picker.opts.exclude
+						end
+
+						-- Show exclude+hidden+ignored
+						if not h or not i then
+							vim.notify("Show hidden")
+							picker.opts.exclude = {}
 							picker.opts.hidden = true
-						elseif h and not i then
 							picker.opts.ignored = true
+						-- Hide exclude+hidden+ignored
 						else
+							vim.notify("Don't show hidden & ignored")
+							picker.opts.exclude = picker.opts._exclude
 							picker.opts.hidden = false
 							picker.opts.ignored = false
 						end
 
+						-- Refresh to apply changes to "exclude".
 						picker:refresh()
 					end,
 					qflist_main = function(picker)
@@ -120,6 +131,10 @@ return {
 				},
 				sources = {
 					explorer = {
+						exclude = {
+							-- Godot
+							"*.uid",
+						},
 						layout = {
 							git_status = true,
 							git_status_open = false,
@@ -138,6 +153,10 @@ return {
 						},
 						win = {
 							list = {
+								keys = {
+									-- Toggle exclude,hidden,ignored on CTRL+H
+									["<C-h>"] = "toggle_hidden_ignored",
+								},
 								wo = {
 									number = true,
 									relativenumber = true,

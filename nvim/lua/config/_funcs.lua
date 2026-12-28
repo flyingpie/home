@@ -102,4 +102,8 @@ M.ensure_normal_win = function(win)
 	end
 end
 
+M.toggle_oil = function()
+	require("oil").toggle_float()
+end
+
 return M
