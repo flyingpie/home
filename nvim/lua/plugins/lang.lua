@@ -140,6 +140,7 @@ return {
 				"gitignore",
 				"html",
 				"http",
+				"hurl",
 				"ini",
 				"java",
 				"javascript",

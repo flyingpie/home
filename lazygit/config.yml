@@ -36,8 +36,8 @@ gui:
       '*': '#b4befe'
 keybinding:
   universal:
-    prevBlock-alt: ""
-    nextBlock-alt: ""
+    prevBlock: [<left>, <backtab>]
+    nextBlock: [<right>, <tab>]
     jumpToBlock:
       - "1"
       - "h"
@@ -45,6 +45,5 @@ keybinding:
       - "4"
       - "5"
     focusMainView: "l"
-
 update:
   method: never
